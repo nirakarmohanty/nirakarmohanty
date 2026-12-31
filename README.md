@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nirakar Mohanty 👋</h1>
+<h1 align="center">Hi, I'm Nirakar 👋</h1>
 
 <p align="center">
   <strong>Java &amp; Spring Boot Educator · Software Engineer · Content Creator</strong>
