@@ -31,10 +31,7 @@ I create practical, developer-focused content on Java and modern backend enginee
 |---|---|
 | [Designpattern](https://github.com/nirakarmohanty/Designpattern) | Practical examples of common design patterns |
 | [solid-design-principle](https://github.com/nirakarmohanty/solid-design-principle) | Applying SOLID principles with Java examples |
-| [microservices-project](https://github.com/nirakarmohanty/microservices-project) | Microservices implementation and configuration |
-| [Spring-Boot-All](https://github.com/nirakarmohanty/Spring-Boot-All) | Spring Boot examples and tutorials |
-| [gRPC-demo](https://github.com/nirakarmohanty/gRPC-demo) | gRPC concepts and implementation |
-| [DataStructure](https://github.com/nirakarmohanty/DataStructure) | Data structures and algorithms |
+
 
 ## Tech Stack
 
